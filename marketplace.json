@@ -1,0 +1,13 @@
+{
+  "name": "android-phone-marketplace",
+  "plugins": [
+    {
+      "name": "android-phone",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Control a real Android phone over adb: devices, shell, tap, swipe, text, key, screenshot, uiautomator UI tree, guarded APK install, package listing. Caveat: requires `adb` on PATH or ANDROID_ADB; with no device attached it prints wireless-debugging setup steps instead of failing. Not the android-emulator plugin (AVDs).",
+      "displayName": "Android Phone",
+      "category": "developer-tools"
+    }
+  ]
+}

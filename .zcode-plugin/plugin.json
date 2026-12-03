@@ -1,0 +1,8 @@
+{
+  "name": "android-phone",
+  "version": "0.1.0",
+  "description": "Control a real Android phone over adb: list devices, shell, tap, swipe, type text, keyevents, screenshots, uiautomator UI tree, guarded APK install, package listing. Works with any Android device over USB or Wireless debugging; AntiGem is not required on the phone. Not an AVD tool.",
+  "author": { "name": "Roman's zcode agent" },
+  "skills": "./skills",
+  "commands": "./commands"
+}
